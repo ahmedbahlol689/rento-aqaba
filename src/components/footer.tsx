@@ -1,0 +1,2 @@
+import Link from "next/link";
+export function Footer(){return <footer className="site-footer" dir="rtl"><div className="container footer-inner"><Link href="/" className="brand footer-brand"><span className="brand-mark">ر</span><span>رنتو<span className="brand-dot">.</span></span></Link><p>أشياء أكثر، مغامرات أكثر. من العقبة وإليها.</p><div className="footer-links"><Link href="/terms">الشروط والأحكام</Link><Link href="/privacy">الخصوصية</Link><Link href="/faq">الأسئلة الشائعة</Link></div><span className="copyright">© ٢٠٢٦ رنتو · العقبة، الأردن</span></div></footer>}
